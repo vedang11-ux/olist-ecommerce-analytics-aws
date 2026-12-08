@@ -1,0 +1,16 @@
+customer_state,rn,category,revenue
+MG,1,health_beauty,154324.15
+MG,2,bed_bath_table,128760.49
+MG,3,watches_gifts,121622.03
+PR,1,sports_leisure,57653.3
+PR,2,watches_gifts,57287.2
+PR,3,health_beauty,53730.23
+RJ,1,watches_gifts,174895.01
+RJ,2,bed_bath_table,144251.79
+RJ,3,health_beauty,140236.35
+RS,1,bed_bath_table,60040.95
+RS,2,furniture_decor,53774.9
+RS,3,computers_accessories,52380.04
+SP,1,bed_bath_table,472238.07
+SP,2,health_beauty,453916.48
+SP,3,watches_gifts,421546.6
