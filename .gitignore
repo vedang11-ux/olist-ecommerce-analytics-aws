@@ -1,0 +1,5 @@
+.env
+data_raw/
+data_clean/
+.ipynb_checkpoints/
+*.pem
